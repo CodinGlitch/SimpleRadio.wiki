@@ -6,11 +6,6 @@ When holding right click on the radio, you will transmit your voice to other pla
 Other functionality like proximity chat (should) remain the same.
  
 
-Requires Simple Voice Chat
-
-NOTE: This requires you to enable 'open_groups' in the Simple Voice Chat configuration!
-
-
 
 Recipe:
 
