@@ -1,3 +1,5 @@
+![transceiver](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/07f11793-f468-4634-8b40-26c8ac86c1b2)
+
 The transceiver is a handheld device that allows you to communicate to other players over long distances.
 
 ## Recipe
