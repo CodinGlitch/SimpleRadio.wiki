@@ -1,0 +1,1 @@
+The transceiver is a handheld device that allows you to communicate to other players over long distances.
