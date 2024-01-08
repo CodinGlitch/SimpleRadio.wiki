@@ -27,10 +27,6 @@ Other functionality like proximity chat (should) remain the same.
 | ❌ | Weather interference |
 | ❌ | Altitude influences interference amount |
 
-<br>
-
-Check the [wiki](https://github.com/CodinGlitch/SimpleRadio/wiki) for more information on the features of the mod.
-
 ## Supported Versions and Mod Loaders
 ❌ - Unsupported
 ✅ - Supported
