@@ -1,1 +1,1 @@
-frequency modulation
+FM, or [Frequency Modulation](https://en.wikipedia.org/wiki/Frequency_modulation) is a frequency modulation type which will provide a clearer audio output, but ultimately have less range than [AM](https://github.com/CodinGlitch/SimpleRadio/wiki/AM).
