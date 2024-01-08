@@ -2,6 +2,9 @@
     - [Transceiver](https://github.com/CodinGlitch/SimpleRadio/wiki/Transceiver)
     - [Radio](https://github.com/CodinGlitch/SimpleRadio/wiki/Radio)
     - [Radiosmithing Station](https://github.com/CodinGlitch/SimpleRadio/wiki/Radiosmithing-Station)
+    - [Frequencies](https://github.com/CodinGlitch/SimpleRadio/wiki/Frequencies)
+        - [FM](https://github.com/CodinGlitch/SimpleRadio/wiki/FM)
+        - [AM](https://github.com/CodinGlitch/SimpleRadio/wiki/AM)
     - Modules
         - [Transmitting Module](https://github.com/CodinGlitch/SimpleRadio/wiki/Transmitting-Module)
         - [Receiving Module](https://github.com/CodinGlitch/SimpleRadio/wiki/Receiving-Module)
