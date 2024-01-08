@@ -1,1 +1,1 @@
-amplitude modulation
+AM, or [Amplitude Modulation](https://en.wikipedia.org/wiki/Amplitude_modulation) is a frequency modulation type which will reach farther, but provide a less clear audio output.
