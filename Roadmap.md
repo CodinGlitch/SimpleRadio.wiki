@@ -3,7 +3,7 @@ This is a plan of which features I plan on prioritizing, in order from highest t
 Note that this is not a guarantee of which features will come out before another, and I may decide to work on others if I deem them more important.
 
 ## Fully customizable config compatible with cloth config, etc.
-40% - ▰▰▰▰╍╍╍╍╍╍
+60% - ▰▰▰▰▰▰╍╍╍╍
 
 This is by far the most important feature that I hope to get out as soon as possible, as it is an extremely important part of the mod to allow the players to customize the mod how they see fit.
 ## Compile audio from nearby players as well
