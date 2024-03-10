@@ -11,9 +11,13 @@ This is by far the most important feature that I hope to get out as soon as poss
 
 Gathering audio from nearby players would be a nice quality of life feature to enhance the gameplay. Bonus points because it can be reused later for the microphone block when I get to that.
 ## Radio upgrades that can increase range, improve audio quality, etc.
-0% - ╍╍╍╍╍╍╍╍╍╍
+10% - ▰╍╍╍╍╍╍╍╍╍
 
 Tiered upgrades from iron to netherite with different types such as range or clarity which can improve certain aspects of communication, but are limited in some ways.
+## Additive transceiving
+0% - ╍╍╍╍╍╍╍╍╍╍
+
+At the moment, receiving devices do not have an effective 'range' that can be upgraded, and I'd like to change that. By drawing two circles around the transmitter and the receiver with the radius being equal to that of their ranges, the effectiveness of transmission could instead be determined by how much said circles intersect.
 ## Rechargable battery for transceivers
 0% - ╍╍╍╍╍╍╍╍╍╍
 
@@ -46,3 +50,11 @@ In real life, amplitude modulation is able to travel much farther than frequency
 0% - ╍╍╍╍╍╍╍╍╍╍
 
 To encourage the creation of radio towers and the like, altitude and sky clearance will have an effect on the interference of the transmission. Also ties back to weather and environmental interference, as placing an antenna in a cave probably isn't the best idea if you want people to hear it.
+## Relay towers
+0% - ╍╍╍╍╍╍╍╍╍╍
+
+Relay towers provide a strategic method of expanding the effective range of a transmitter, by _relaying_ the frequency around an additional radius around itself.
+## Transmission mapping
+0% - ╍╍╍╍╍╍╍╍╍╍
+
+In order to provide the player with a way of visualizing their current radio network setup, a map that shows all of the relay towers connected to a certain transmitting device as well as their ranges would prove to be useful.
