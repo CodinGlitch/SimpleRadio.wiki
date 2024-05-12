@@ -11,7 +11,7 @@ This is by far the most important feature that I hope to get out as soon as poss
 
 Gathering audio from nearby players would be a nice quality of life feature to enhance the gameplay. Bonus points because it can be reused later for the microphone block when I get to that.
 ## Radio upgrades that can increase range, improve audio quality, etc.
-10% - ▰╍╍╍╍╍╍╍╍╍
+30% - ▰▰▰╍╍╍╍╍╍╍
 
 Tiered upgrades from iron to netherite with different types such as range or clarity which can improve certain aspects of communication, but are limited in some ways.
 ## Additive transceiving
