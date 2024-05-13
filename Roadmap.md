@@ -14,6 +14,11 @@ Gathering audio from nearby players would be a nice quality of life feature to e
 30% - ▰▰▰╍╍╍╍╍╍╍
 
 Tiered upgrades from iron to netherite with different types such as range or clarity which can improve certain aspects of communication, but are limited in some ways.
+Gathering audio from nearby players would be a nice quality of life feature to enhance the gameplay. Bonus points because it can be reused later for the microphone block when I get to that.
+## Half-duplex 'walkie talkies'
+0% - ╍╍╍╍╍╍╍╍╍╍
+
+The current 'transceiver' items is a **full-duplex** communications device, meaning it is able to *transmit* and *receive* signals *simultaneously*. After it was brought up by someone, it was decided that a half-duplex device, wherein you can listen and speak, but not at the same time, would be a nice implementation to add.
 ## Additive transceiving
 0% - ╍╍╍╍╍╍╍╍╍╍
 
@@ -42,6 +47,10 @@ Takes audio from a microphone and transmits it through the frequency.
 0% - ╍╍╍╍╍╍╍╍╍╍
 
 Antennae pair with receivers and transmitters so they can actually do their thing.
+## Audio loader
+0% - ╍╍╍╍╍╍╍╍╍╍
+
+An audio loader that can play audio files and transmit them through a transmitter.
 ## Weather and environmental interference
 0% - ╍╍╍╍╍╍╍╍╍╍
 
