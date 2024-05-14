@@ -7,7 +7,7 @@ Note that this is not a guarantee of which features will come out before another
 
 This is by far the most important feature that I hope to get out as soon as possible, as it is an extremely important part of the mod to allow the players to customize the mod how they see fit.
 ## Compile audio from nearby players as well
-0% - ╍╍╍╍╍╍╍╍╍╍
+100% - ▰▰▰▰▰▰▰▰▰▰
 
 Gathering audio from nearby players would be a nice quality of life feature to enhance the gameplay. Bonus points because it can be reused later for the microphone block when I get to that.
 ## Radio upgrades that can increase range, improve audio quality, etc.
@@ -28,11 +28,11 @@ At the moment, receiving devices do not have an effective 'range' that can be up
 
 Sort of a 'nerf' for transceivers, so that players are required to charge it every now and then, although battery usage will be dependent on activity and likely won't use much anyway. Downside of having to create an energy source alongside this to make it actually usable.
 ## Microphone block that transmits audio of every player nearby
-0% - ╍╍╍╍╍╍╍╍╍╍
+80% - ▰▰▰▰▰▰▰▰╍╍
 
 A microphone block can, for example, be used to transmit audio from 5 different players at the same time. Good for something like a podcast or something (bad example but you get the point).
 ## Speaker block that can play audio in conjunction with a receiver
-0% - ╍╍╍╍╍╍╍╍╍╍
+50% - ▰▰▰▰▰╍╍╍╍╍
 
 Pretty self-explanatory, takes audio from a receiver and outputs it. Could potentially be upgradable to improve audio quality or range.
 ## Receiver block that can receive audio transmitted by transmitters, requires a speaker
@@ -44,7 +44,7 @@ Takes audio being transmitted and relays it to connected components (speaker).
 
 Takes audio from a microphone and transmits it through the frequency.
 ## Antennae that can increase transmitting/receiving range of a block
-0% - ╍╍╍╍╍╍╍╍╍╍
+20% - ▰▰╍╍╍╍╍╍╍╍
 
 Antennae pair with receivers and transmitters so they can actually do their thing.
 ## Audio loader
