@@ -7,4 +7,4 @@ Being a radio-receiving and transmitting object, it holds a frequency to which i
 # Recipe
 To craft the transceiver, you must first have a [Receiving Module](https://github.com/CodinGlitch/SimpleRadio/wiki/Receiving-Module), a [Transmitting Module](https://github.com/CodinGlitch/SimpleRadio/wiki/Transmitting-Module), and a [Speaking Module](https://github.com/CodinGlitch/SimpleRadio/wiki/Speaking-Module).
 
-![image](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/11e2a66d-b9d0-43ae-9c5f-9db69ccd189a)
+![transceiver](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/41f86dce-cd04-45c5-b2f8-dd46624ba0f7)
