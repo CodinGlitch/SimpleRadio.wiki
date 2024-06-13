@@ -1,4 +1,4 @@
-![transmitting_module](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/cfb68a04-ae22-4008-ba4c-977655630b00)
+![transmitting_module_icon](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/b7e313b7-844d-4cdb-87ed-d2f9af54518b)
 
 The transmitting module is a crafting module used in crafting items which can transmit radio signals.
 
