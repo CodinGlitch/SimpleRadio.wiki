@@ -12,4 +12,5 @@ In order to use the Radiosmithing Station, you must first place any radio-receiv
 ![image](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/ee44cea0-fb57-4438-b221-9913f4b264f4)
 
 # Recipe
-![image](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/11cfb081-2f24-4d66-b1a6-e105dc4e3b79)
+
+![radiosmither](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/f71591df-db0b-43db-890e-238f49fbbf27)
