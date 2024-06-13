@@ -3,4 +3,4 @@ The microphone is a [listening](https://github.com/CodinGlitch/SimpleRadio/wiki/
 Being a radio-transmitting object, it holds a frequency to which it will listen to, which can be changed by tinkering with it through the [Radiosmithing Station](https://github.com/CodinGlitch/SimpleRadio/wiki/Radiosmithing-Station).
 
 # Recipe
-![microphone](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/4c362414-9c20-4504-ab24-a1f3d9085461)
+![microphone](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/29ae7e80-6c10-4b26-8209-3fc96acc51c6)
