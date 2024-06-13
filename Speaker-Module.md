@@ -3,4 +3,4 @@
 The speaker module is a crafting module used in crafting items which can output radio signals as audio.
 
 # Recipe
-![image](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/32090810-fa24-4155-bb4d-04980da53488)
+![speaker_module](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/776b8ac8-f868-4eb4-ad31-8d71dbd12619)
