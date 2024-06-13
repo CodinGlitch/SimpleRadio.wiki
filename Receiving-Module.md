@@ -3,4 +3,4 @@
 The receiving module is a crafting module used in crafting items which can receive radio signals.
 
 # Recipe
-![image](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/04465373-ae72-492e-bbf5-fafc1b05a917)
+![receiving_module](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/53d9c738-8b7a-4cf4-8c21-4b78579283da)
