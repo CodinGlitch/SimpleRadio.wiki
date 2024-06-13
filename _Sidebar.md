@@ -2,6 +2,8 @@
 - Items
     - [Transceiver](https://github.com/CodinGlitch/SimpleRadio/wiki/Transceiver)
     - [Radio](https://github.com/CodinGlitch/SimpleRadio/wiki/Radio)
+    - [Speaker](https://github.com/CodinGlitch/SimpleRadio/wiki/Speaker)
+    - [Microphone](https://github.com/CodinGlitch/SimpleRadio/wiki/Microphone)
     - [Radiosmithing Station](https://github.com/CodinGlitch/SimpleRadio/wiki/Radiosmithing-Station)
     - [Frequencies](https://github.com/CodinGlitch/SimpleRadio/wiki/Frequencies)
         - [FM](https://github.com/CodinGlitch/SimpleRadio/wiki/FM)
@@ -10,3 +12,4 @@
         - [Transmitting Module](https://github.com/CodinGlitch/SimpleRadio/wiki/Transmitting-Module)
         - [Receiving Module](https://github.com/CodinGlitch/SimpleRadio/wiki/Receiving-Module)
         - [Speaker Module](https://github.com/CodinGlitch/SimpleRadio/wiki/Speaker-Module)
+        - [Listener Module](https://github.com/CodinGlitch/SimpleRadio/wiki/Listener-Module)
