@@ -3,4 +3,4 @@
 The listener module is a crafting module used in crafting items which can listen to nearby players.
 
 # Recipe
-![listener_module](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/4962fa85-a563-47f0-952d-87d26b7994d8)
+![listener_module](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/176128e0-ef3b-43c1-8590-50c7ad5e374d)
