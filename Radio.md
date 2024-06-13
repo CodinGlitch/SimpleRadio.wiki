@@ -7,4 +7,4 @@ Being a radio-receiving object, it holds a frequency to which it will listen to,
 # Recipe
 To craft the radio, you must first have a [Receiving Module](https://github.com/CodinGlitch/SimpleRadio/wiki/Receiving-Module) and a [Speaking Module](https://github.com/CodinGlitch/SimpleRadio/wiki/Speaking-Module).
 
-![radio](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/022f6875-91d2-498a-8b18-f1d50b7f4f48)
+![radio](https://github.com/CodinGlitch/SimpleRadio/assets/22829873/574019cf-edc8-4e81-9068-a775e9aff72c)
