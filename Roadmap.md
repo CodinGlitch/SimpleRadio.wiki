@@ -14,7 +14,6 @@ Gathering audio from nearby players would be a nice quality of life feature to e
 30% - ▰▰▰╍╍╍╍╍╍╍
 
 Tiered upgrades from iron to netherite with different types such as range or clarity which can improve certain aspects of communication, but are limited in some ways.
-Gathering audio from nearby players would be a nice quality of life feature to enhance the gameplay. Bonus points because it can be reused later for the microphone block when I get to that.
 ## Half-duplex 'walkie talkies'
 30% - ▰▰▰╍╍╍╍╍╍╍
 
