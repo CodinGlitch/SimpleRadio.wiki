@@ -66,3 +66,7 @@ Relay towers provide a strategic method of expanding the effective range of a tr
 0% - ╍╍╍╍╍╍╍╍╍╍
 
 In order to provide the player with a way of visualizing their current radio network setup, a map that shows all of the relay towers connected to a certain transmitting device as well as their ranges would prove to be useful.
+## VR compatibility
+0% - ╍╍╍╍╍╍╍╍╍╍
+
+I see this mod as an essential feature for a VR playthrough; text chat can be inconvenient, while proximity chat is not viable over long distances. Although this mod should be usable off the bat, some quality of life features (holding up transceiver to face to activate, etc.) would make the experience much more immersive.
