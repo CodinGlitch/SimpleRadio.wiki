@@ -4,7 +4,7 @@ This roadmap has been separated into two stages
 Note that this is not a guarantee of which features will come out before another, and I may decide to work on others if I deem them more important.
 
 # Stage One
-These are essential features of the base mod, things that 
+These are essential features of the base mod, things that will not be separated into addons and be packaged with the main mod.
 
 ***
 
@@ -119,11 +119,17 @@ I see this mod as an essential feature for a VR playthrough; text chat can be in
 
 ### API
 0% - ╍╍╍╍╍╍╍╍╍╍
+
 The API will mark the beginning second stage of the mod—many things past this point will be heavily feature-oriented and aimed towards additional content in the form of separate addons.
 
 ***
 
 ## Globality
+
+### Dishes
+0% - ╍╍╍╍╍╍╍╍╍╍
+
+Dishes, compared to antennas, will provide a massively stronger receiving strength in a certain direction (namely, upwards for space communication in terms of compatibility for space mods)
 
 ### Relay towers
 0% - ╍╍╍╍╍╍╍╍╍╍
