@@ -1,4 +1,6 @@
 This is a plan of which features I plan on prioritizing, in order from highest to lowest priority.
+See also: [Compatibility Roadmap](https://github.com/CodinGlitch/SimpleRadio/wiki/Compatibility-Roadmap)
+
 This roadmap has been separated into two stages
 
 Note that this is not a guarantee of which features will come out before another, and I may decide to work on others if I deem them more important.
